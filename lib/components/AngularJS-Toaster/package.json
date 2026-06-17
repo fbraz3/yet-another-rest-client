@@ -14,7 +14,7 @@
     "angular-animate": "~1.2.8",
     "angular-mocks": "^1.4.7",
     "jasmine-core": "^2.3.4",
-    "karma": "^0.13.21",
+    "karma": "^6.4.4",
     "karma-chrome-launcher": "^0.2.2",
     "karma-coverage": "^0.5.3",
     "karma-jasmine": "^0.3.7",
