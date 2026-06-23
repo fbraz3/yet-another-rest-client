@@ -57,20 +57,20 @@
     "url": "http://github.com/angulartics/angulartics/issues"
   },
   "devDependencies": {
-    "grunt": "^0.4.5",
+    "grunt": "^1.6.2",
     "grunt-bump": "0.7.0",
     "grunt-contrib-clean": "0.7.0",
     "grunt-contrib-concat": "0.5.1",
     "grunt-contrib-jshint": "0.11.3",
     "grunt-contrib-uglify": "0.11.0",
     "grunt-conventional-changelog": "5.0.0",
-    "grunt-karma": "0.12.1",
+    "grunt-karma": "4.0.2",
     "grunt-shell": "^1.0.0",
     "jasmine-core": "2.4.1",
-    "karma": "0.13.19",
+    "karma": "6.3.16",
     "karma-jasmine": "0.3.6",
     "karma-phantomjs-launcher": "0.2.3",
     "load-grunt-tasks": "3.4.0",
-    "phantomjs": "1.9.19"
+    "phantomjs": "2.1.7"
   }
 }
